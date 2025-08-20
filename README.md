@@ -58,48 +58,48 @@ smartresto/
 └── README.md 
 ```
 
-<hr/>
+---
 
 ## ⚡ Installation & Setup
-🔹 Clone the project
-    git clone https://github.com/username/smartresto.git
-    cd smartresto
-
-🔹 **Backend (Laravel)**
-    cd backend
-    composer install
-    cp .env.example .env
-    php artisan key:generate
-    php artisan migrate --seed
-    php artisan serve
-
-🔹 **Frontend (React + TS)**
-    cd frontend
-    npm install
-    npm run dev
-
-🔑 **Demo Accounts (Example)**
-  Role       ||  Email                    || Password
-- - - - - - - - - - - - - - - - - - - - - - - - - -
-    Admin    || 	admin@smartresto.com	  || password
-    Serveur  || 	serveur@smartresto.com	|| password
-    Caissier ||  	caissier@smartresto.com	|| password
-    Cuisine  || 	cuisine@smartresto.com	|| password
-    Livreur  || 	livreur@smartresto.com	|| password
-
+    🔹 Clone the project
+        git clone https://github.com/username/smartresto.git
+        cd smartresto
+    
+    🔹 **Backend (Laravel)**
+        cd backend
+        composer install
+        cp .env.example .env
+        php artisan key:generate
+        php artisan migrate --seed
+        php artisan serve
+    
+    🔹 **Frontend (React + TS)**
+        cd frontend
+        npm install
+        npm run dev
+    
+    🔑 **Demo Accounts (Example)**
+      Role       ||  Email                    || Password
+    - - - - - - - - - - - - - - - - - - - - - - - - - -
+        Admin    || 	admin@smartresto.com	  || password
+        Serveur  || 	serveur@smartresto.com	|| password
+        Caissier ||  	caissier@smartresto.com	|| password
+        Cuisine  || 	cuisine@smartresto.com	|| password
+        Livreur  || 	livreur@smartresto.com	|| password
+---
 ![SmartResto Logo](./frontend//src/assets/logo.png)
-
+---
 ## 📊 ERD – Database Model
 ![class diagramme](./frontend/src/assets/cd.svg)
-
+---
 ## 🚀 Future Improvements
 💳 Online payments (Stripe / PayPal)
 🤖 AI-powered sales prediction
 📲 Mobile app version (React Native)
-
+---
 ## 👨‍💻 Authors
 Ashraf Kaâ-ouarda – Full Stack Developer
-
+---
 ## ⭐ Support
 If you like this project, don’t forget to star ⭐ the repo!
 Your support helps make SmartResto even better.
