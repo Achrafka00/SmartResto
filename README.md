@@ -90,7 +90,7 @@ smartresto/
 ![SmartResto Logo](./frontend//src/assets/logo.png)
 
 ## 📊 ERD – Database Model
-![SmartResto Logo](./frontend/src/assets/cd.svg)
+![class diagramme](./frontend/src/assets/cd.svg)
 
 ## 🚀 Future Improvements
 💳 Online payments (Stripe / PayPal)
